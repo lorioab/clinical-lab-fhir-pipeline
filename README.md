@@ -40,7 +40,7 @@ FHIR Observation transformation
         ↓
 JSON export
 
-## Terminology Audit and LOINC Validation
+**## Terminology Audit and LOINC Validation**
 
 ### Objective
 To assess the consistency of laboratory terminology codes and descriptions in the synthetic dataset against an official LOINC reference table.
