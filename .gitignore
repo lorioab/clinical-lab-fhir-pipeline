@@ -25,3 +25,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# LOINC reference file
+data/reference/Loinc.csv
