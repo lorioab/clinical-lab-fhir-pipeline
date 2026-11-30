@@ -1,0 +1,11 @@
+DATE,PATIENT,ENCOUNTER,CATEGORY,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2018-01-14T05:45:32Z,40d21d8c-1b90-731e-ff08-b28e2da96950,40d21d8c-1b90-731e-db4a-d51e3430d6ee,laboratory,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,163.4,mg/dL,numeric
+2018-01-14T05:45:32Z,40d21d8c-1b90-731e-ff08-b28e2da96950,40d21d8c-1b90-731e-db4a-d51e3430d6ee,laboratory,2571-8,Triglyceride [Mass/volume] in Serum or Plasma,137.1,mg/dL,numeric
+2018-01-14T05:45:32Z,40d21d8c-1b90-731e-ff08-b28e2da96950,40d21d8c-1b90-731e-db4a-d51e3430d6ee,laboratory,18262-6,Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay,79.4,mg/dL,numeric
+2018-01-14T05:45:32Z,40d21d8c-1b90-731e-ff08-b28e2da96950,40d21d8c-1b90-731e-db4a-d51e3430d6ee,laboratory,2085-9,Cholesterol in HDL [Mass/volume] in Serum or Plasma,56.6,mg/dL,numeric
+2018-01-14T05:45:32Z,40d21d8c-1b90-731e-ff08-b28e2da96950,40d21d8c-1b90-731e-db4a-d51e3430d6ee,laboratory,6690-2,Leukocytes [#/volume] in Blood by Automated count,3.6,10*3/uL,numeric
+2021-10-02T00:09:11Z,5be8161e-cfc3-295b-adf7-ece4d0a5d035,5be8161e-cfc3-295b-c426-ed00d361108a,laboratory,2514-8,Ketones [Presence] in Urine by Test strip,Urine ketones not detected (finding),{nominal},text
+2021-10-02T00:09:11Z,5be8161e-cfc3-295b-adf7-ece4d0a5d035,5be8161e-cfc3-295b-c426-ed00d361108a,laboratory,5802-4,Nitrite [Presence] in Urine by Test strip,Nitrite detected in urine (finding),{nominal},text
+2021-10-02T00:09:11Z,5be8161e-cfc3-295b-adf7-ece4d0a5d035,5be8161e-cfc3-295b-c426-ed00d361108a,laboratory,5794-3,Hemoglobin [Presence] in Urine by Test strip,Urine blood test = + (finding),{nominal},text
+2021-10-02T00:09:11Z,5be8161e-cfc3-295b-adf7-ece4d0a5d035,5be8161e-cfc3-295b-c426-ed00d361108a,laboratory,5799-2,Leukocyte esterase [Presence] in Urine by Test strip,Urine leukocyte test one plus (finding),{nominal},text
+2021-10-02T00:09:11Z,5be8161e-cfc3-295b-adf7-ece4d0a5d035,5be8161e-cfc3-295b-c426-ed00d361108a,laboratory,24124-0,Casts [Presence] in Urine sediment by Light microscopy,Urine microscopy: no casts (finding),{nominal},text

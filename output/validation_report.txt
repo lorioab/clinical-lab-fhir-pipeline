@@ -1,0 +1,42 @@
+
+LABORATORY FHIR PIPELINE
+VALIDATION REPORT
+=================
+
+Total Observations: 39130
+
+STRUCTURAL VALIDATION
+--------------------
+Missing required fields: 0
+Missing result values: 0
+Invalid LOINC structure: 0
+Incorrect result types: 0
+Invalid statuses: 0
+Invalid references: 0
+Empty reference IDs: 0
+Invalid dates: 0
+
+FHIR BUNDLE VALIDATION
+----------------------
+Correct resource type: True
+Correct Bundle type: True
+Total matches entries: True
+Invalid Bundle entries: 0
+
+RESULT
+------
+Custom validation checks completed.
+
+
+UCUM VALIDATION
+---------------
+Standardized pH codes [pH]: 779
+Unstandardized pH codes pH: 0
+
+UCUM MAPPING AUDIT
+-----------------
+Source records normalized from pH to [pH]: 706
+Source records already using [pH]: 73
+Total standardized [pH] records: 779
+Missing source units: 95
+Unmapped non-missing units: 0
