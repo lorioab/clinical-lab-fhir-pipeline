@@ -1,84 +1,86 @@
 # Clinical Laboratory Data to FHIR Pipeline
 
-A Python pipeline for transforming synthetic clinical laboratory data into standardized HL7 FHIR resources.
-
 ## Overview
 
-This project explores the transformation of clinical laboratory data into standardized HL7 FHIR resources using Python.
+This project demonstrates an end-to-end data pipeline for processing synthetic clinical laboratory data and transforming it into interoperable HL7 FHIR resources.
 
-The pipeline uses synthetic healthcare data from Synthea to demonstrate data processing, validation, terminology standardization, and interoperability.
+The pipeline performs data profiling, cleaning, terminology auditing, unit standardization, FHIR transformation, and structural validation of laboratory observations.
 
 ## Objectives
 
-- Explore and process clinical laboratory data using Python
-- Perform data quality checks and validation
-- Identify and map laboratory tests to standardized terminology
-- Transform laboratory records into FHIR Observation resources
-- Export structured data in JSON format
+- Profile and assess the quality of clinical laboratory data.
+- Clean and prepare laboratory records for transformation.
+- Audit laboratory codes against LOINC.
+- Standardize laboratory units using UCUM candidate mappings.
+- Transform laboratory records into FHIR Observation resources.
+- Generate a FHIR Bundle for interoperability.
+- Implement automated structural validation and reporting.
 
-## Technologies
+## Technologies and Standards
 
 - Python
-- pandas
-- CSV
+- Pandas
 - JSON
-- HL7 FHIR
 - LOINC
+- UCUM
+- HL7 FHIR
+- Git and GitHub
 
-## Workflow
+## Dataset
+
+The project uses a synthetic healthcare dataset containing clinical observations.
+
+| Dataset characteristic | Value |
+|---|---:|
+| Total source observations | 86,168 |
+| Laboratory observations | 39,130 |
+| Numeric laboratory results | 31,317 |
+| Text laboratory results | 7,813 |
+| Unique laboratory codes | 134 |
+| Records with missing units | 95 |
+
+The dataset was filtered to laboratory observations for the terminology mapping and FHIR transformation workflow.
+
+## Pipeline Workflow
 
 ```text
-Synthetic laboratory data
-        ↓
-Data extraction
-        ↓
-Data cleaning and validation
-        ↓
-Terminology mapping
-        ↓
-FHIR Observation transformation
-        ↓
-JSON export
+Raw Clinical Data
+       |
+       v
+Data Profiling
+       |
+       v
+Data Cleaning
+       |
+       v
+Laboratory Data Extraction
+       |
+       v
+LOINC Terminology Audit
+       |
+       v
+UCUM Unit Audit and Normalization
+       |
+       v
+FHIR Observation Transformation
+       |
+       v
+FHIR Bundle Generation
+       |
+       v
+Structural Validation
+       |
+       v
+Validation Report
 ```
-## Terminology Audit and LOINC Validation
 
-### Objective
-To assess the consistency of laboratory terminology codes and descriptions in the synthetic dataset against an official LOINC reference table.
+## Project Structure
 
-### Methodology
-1. Extracted unique laboratory codes and standardized descriptions from the cleaned laboratory dataset.
-2. Generated a terminology audit table containing code frequencies.
-3. Loaded the official LOINC reference table.
-4. Matched dataset codes against official LOINC codes using a left join.
-5. Compared standardized dataset descriptions against official LOINC long common names using exact string comparison.
-6. Classified description discrepancies for further review.
-7. Recorded validation source and date.
-
-### Results
-- Unique laboratory codes assessed: **134**
-- Codes matched in LOINC reference: **134 (100%)**
-- Unmatched codes: **0**
-- Exact description matches: **128**
-- Description discrepancies: **6**
-
-### Discrepancy Classification
-| Type | Count |
-|---|---:|
-| Punctuation | 3 |
-| Capitalization | 2 |
-| Word order / wording | 1 |
-| **Total** | **6** |
-
-### Data Quality Decisions
-- Original descriptions were preserved.
-- Standardized descriptions were maintained in a separate column.
-- Description discrepancies were documented rather than silently corrected.
-- All 134 codes were successfully matched against the downloaded LOINC reference table.
-
-### Limitations
-Code matching confirms that the codes exist in the downloaded reference table. Exact description comparison identifies textual differences but does not independently establish semantic equivalence.
-
-Further validation of specimen, units, result scale, and clinical context may be required.
-
-### Output
-`data/processed/terminology_audit.csv`
+```text
+clinical-lab-fhir-pipeline/
+│
+├── data/
+│   ├── raw/
+│   │   └── observations.csv
+│   ├── processed/
+│   │   ├── laboratory_observations.csv
